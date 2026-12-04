@@ -220,6 +220,7 @@ Daily updates incoming. Follow the journey! 🚀
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3884-first-matching-character-from-both-ends](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -380,6 +381,7 @@ Daily updates incoming. Follow the journey! 🚀
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
+| [3884-first-matching-character-from-both-ends](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
