@@ -114,6 +114,7 @@ Daily updates incoming. Follow the journey! 🚀
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/0070-climbing-stairs/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -127,6 +128,7 @@ Daily updates incoming. Follow the journey! 🚀
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0070-climbing-stairs](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/0070-climbing-stairs/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
@@ -378,6 +380,7 @@ Daily updates incoming. Follow the journey! 🚀
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/0070-climbing-stairs/) | Easy |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Lavkush21/DSA-Leet-Code/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 ## Fermat's Little Theorem
 | Problem Name | Difficulty |
